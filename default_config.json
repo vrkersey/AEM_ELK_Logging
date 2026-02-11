@@ -1,0 +1,15 @@
+{
+  "client_id": " ",
+  "client_secrets": [" "],
+  "technical_account_id": " ",
+  "technical_account_email": " ",
+  "ims_org_id": " ",
+  "scopes": [
+    "openid", 
+    "AdobeID", 
+    "read_organizations", 
+    "additional_info.projectedProductContext", 
+    "read_pc.dma_aem_ams"
+  ],
+  "oauth_enabled": true
+}
